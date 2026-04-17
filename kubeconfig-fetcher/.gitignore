@@ -1,0 +1,34 @@
+# Artefatos
+artifacts/*.conf
+artifacts/*.yaml
+
+# Logs
+logs/
+*.log
+
+# Python/Venv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Ansible
+*.retry
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporários
+*.tmp
+/tmp/
